@@ -1,0 +1,15 @@
+torch
+transformers
+datasets
+accelerate
+huggingface-hub
+sentencepiece
+numpy
+pandas
+scikit-learn
+nltk
+sumy
+rouge-score
+bert-score
+tqdm
+jupyterlab
